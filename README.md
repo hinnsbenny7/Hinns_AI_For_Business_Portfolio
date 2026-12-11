@@ -15,3 +15,12 @@ As an engineer working in the semiconductor industry, I believe the knowledge an
 ## AI Statement
 
 Throughout these projects, I used Generative AI tools such as ChatGPT to assist me in writing, debugging, and understanding Python code. I also used AI to better understand various machine learning concepts, interpret model outputs, and troubleshoot errors that I encountered while working in Google Colab. Additionally, AI helped me understand the functionality of different Python libraries and prepare written explanations for my assignments. Using Generative AI throughout this course helped me save time while improving my understanding of machine learning concepts and their practical applications.
+
+## Projects completed in this course:<br>
+Project 1 Chapter 1: Machine Learning Review<br>
+Project 2 Chapter 3: Classification<br>
+Project 3 Chapter 5: Support Vector Machines<br>
+Project 4 Chapter 6: Decision Trees<br>
+Project 5 Chapter 8: Dimensionality Reduction<br>
+Project 6 Chapter 10: Artificial Neural Networks<br>
+Project 7 Chapter 16: Natural Language Processing<br>
